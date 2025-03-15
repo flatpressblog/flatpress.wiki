@@ -1,3 +1,3 @@
 # Welcome to the FlatPress wiki!
 
-[https://wiki.flatpress.org/](This way here)!
+[This way here](https://wiki.flatpress.org/)!
